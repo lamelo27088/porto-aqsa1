@@ -1,0 +1,41 @@
+     body {
+            font-family: 'Inter', sans-serif;
+            background-color: #111111;
+            color: #F4F4F4;
+            overflow-x: hidden;
+        }
+
+        .dial-ring {
+            background: repeating-conic-gradient(
+                from 0deg,
+                rgba(255, 255, 255, 0.25) 0deg 1deg,
+                transparent 1deg 6deg
+            );
+            -webkit-mask-image: radial-gradient(transparent 66%, black 67%, black 70%, transparent 71%);
+            mask-image: radial-gradient(transparent 66%, black 67%, black 70%, transparent 71%);
+        }
+
+        .dial-ring-light {
+            background: repeating-conic-gradient(
+                from 0deg,
+                rgba(17, 17, 17, 0.15) 0deg 1deg,
+                transparent 1deg 6deg
+            );
+            -webkit-mask-image: radial-gradient(transparent 66%, black 67%, black 70%, transparent 71%);
+            mask-image: radial-gradient(transparent 66%, black 67%, black 70%, transparent 71%);
+        }
+
+        /* Hide scrollbar for clean look */
+        ::-webkit-scrollbar {
+            width: 6px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #111111;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #333333;
+            border-radius: 3px;
+        }
+        ::-webkit-scrollbar-thumb:hover {
+            background: #555555;
+        }

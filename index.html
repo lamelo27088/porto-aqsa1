@@ -1,0 +1,509 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="website portofolio untuk aqsa">
+    <meta name="keywords" content="sulaiman aqsa azzikra">
+    <title>Aqsa</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="style.css">
+    <!-- Google Fonts: Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="shortcut icon" href="favicon.ico" type="image/x-icon">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                    },
+                    colors: {
+                        dark: '#111111',
+                        light: '#F4F4F4',
+                        muted: '#888888',
+                    },
+                    animation: {
+                        'spin-slow': 'spin 40s linear infinite',
+                        'marquee': 'marquee 25s linear infinite',
+                    },
+                    keyframes: {
+                        marquee: {
+                            '0%': { transform: 'translateX(0%)' },
+                            '100%': { transform: 'translateX(-50%)' },
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="antialiased selection:bg-white selection:text-black">
+
+    <!-- ==================== HERO SECTION ==================== -->
+    <section id="home" class="relative min-h-screen bg-dark text-white flex flex-col justify-between px-4 sm:px-8 lg:px-12 py-6 overflow-hidden">
+        
+        <!-- Navigation Bar -->
+        <header class="w-full flex flex-wrap items-center justify-between text-[10px] sm:text-xs tracking-widest uppercase z-30 gap-y-4">
+            <div class="flex items-center space-x-6 sm:space-x-10">
+                <a href="#home" class="font-bold hover:opacity-70 transition">sulaiman\aqsa</a>
+                <span class="hidden sm:inline text-neutral-400">JAKARTA, IND</span>
+            </div>
+
+            <nav class="hidden md:flex items-center space-x-6 text-neutral-300 font-medium">
+                <a href="#home" class="hover:text-white transition">HOME/</a>
+                <a href="#about" class="hover:text-white transition">ABOUT/</a>
+                <a href="#projects" class="hover:text-white transition">PROJECTS/</a>
+                <a href="#pricing" class="hover:text-white transition">PRICING/</a>
+            </nav>
+
+            <div class="flex items-center space-x-6">
+                <span id="live-clock" class="text-neutral-400 font-mono">00:00:00</span>
+                <button onclick="openModal()" class="font-semibold hover:underline underline-offset-4 cursor-pointer">LET'S TALK</button>
+            </div>
+        </header>
+
+        <!-- Center Hero Graphic -->
+        <div class="relative flex-1 flex items-center justify-center my-12 md:my-0">
+            <!-- Rotating Dial Background -->
+            <div class="absolute w-[320px] h-[320px] sm:w-[480px] sm:h-[480px] lg:w-[620px] lg:h-[620px] rounded-full dial-ring animate-spin-slow pointer-events-none opacity-70"></div>
+
+            <!-- Decorative Quote Marks -->
+            <span class="hidden sm:block absolute left-2 lg:left-8 top-1/4 text-neutral-600 text-xl font-serif select-none">″</span>
+            <span class="hidden sm:block absolute right-2 lg:right-8 top-1/4 text-neutral-600 text-xl font-serif select-none">″</span>
+            <span class="hidden sm:block absolute left-2 lg:left-8 bottom-1/4 text-neutral-600 text-xl font-serif select-none">″</span>
+            <span class="hidden sm:block absolute right-2 lg:right-8 bottom-1/4 text-neutral-600 text-xl font-serif select-none">″</span>
+
+            <!-- Big Typography + Portrait Image -->
+            <div class="relative flex items-center justify-center w-full max-w-6xl">
+                <h1 class="text-[14vw] sm:text-[13vw] lg:text-[12rem] font-medium tracking-tighter leading-none select-none flex items-center justify-center w-full z-10 text-white mix-blend-difference pointer-events-none">
+                    <span>SULAIMAN/</span>
+                    <span class="inline-block w-[28vw] sm:w-[22vw] lg:w-[300px]"></span>
+                    <span>AQSA</span>
+                </h1>
+
+                <!-- Center Portrait -->
+                <div class="absolute z-20 w-[44vw] max-w-[260px] sm:w-[280px] lg:w-[320px] aspect-[3/4] overflow-hidden shadow-2xl border border-neutral-800 bg-neutral-900">
+                    <img 
+                        src="me.webp" 
+                        alt="Jim Carter Portrait"
+                        onerror="this.src='https://placehold.co/600x800/222222/FFFFFF?text=JIM+CARTER'"
+                        class="w-full h-full object-cover object-top hover:scale-105 transition duration-700"
+                    >
+                </div>
+            </div>
+        </div>
+
+
+        <footer class="w-full flex flex-col sm:flex-row items-start sm:items-end justify-between text-[10px] sm:text-xs tracking-wider uppercase z-30 gap-4">
+            <div class="space-y-1 text-neutral-400">
+                <p>+62 812 8243 3264</p>
+                <a href="mailto:hi@jimcarter.design" class="text-white hover:underline">sulaimanaqsa08@gmail.com</a>
+            </div>
+            <a href="#about" class="flex items-center space-x-2 text-neutral-300 hover:text-white transition">
+                <span>SCROLL DOWN</span>
+                <svg class="w-3.5 h-3.5 animate-bounce" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 14l-7 7m0 0l-7-7m7 7V3"></path>
+                </svg>
+            </a>
+        </footer>
+    </section>
+
+    <!-- ==================== ABOUT SECTION ==================== -->
+    <section id="about" class="relative bg-light text-dark py-24 sm:py-32 lg:py-40 px-4 sm:px-8 overflow-hidden">
+        <!-- Decorative Side Dials -->
+        <div class="hidden lg:block absolute -left-64 top-1/2 -translate-y-1/2 w-[500px] h-[500px] rounded-full dial-ring-light pointer-events-none"></div>
+        <div class="hidden lg:block absolute -right-64 top-1/2 -translate-y-1/2 w-[500px] h-[500px] rounded-full dial-ring-light pointer-events-none"></div>
+
+        <div class="max-w-4xl mx-auto text-center relative z-10">
+            <h2 class="text-xl sm:text-2xl md:text-3xl lg:text-4xl font-semibold uppercase tracking-tight leading-snug sm:leading-tight text-neutral-900">
+                HI! I'M A STUDENT FROM AL - AZHAR AND I'M TRYING TO FIND A NEW CREATIVITY, I LIVED IN JAKARTA, AND I LOVE TO WORK TOGETHER WITH OTHERS BUT IM JUST KINDA LAZY TO WORK BUT I WILL ALWAYS BE ACTIVE IN ANY PLATFORMS.
+            </h2>
+
+            <div class="mt-12 flex items-center justify-center">
+                <a href="#projects" class="group inline-flex items-center space-x-3">
+                    <span class="px-6 py-3 rounded-full bg-neutral-200 text-neutral-900 text-xs font-semibold uppercase tracking-wider group-hover:bg-neutral-300 transition">
+                        More About Me
+                    </span>
+                    <span class="w-10 h-10 rounded-full bg-dark text-white flex items-center justify-center group-hover:scale-110 transition">
+                        <svg class="w-4 h-4 transform group-hover:translate-x-0.5 transition" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"></path>
+                        </svg>
+                    </span>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== PROJECTS SHOWCASE ==================== -->
+    <section id="projects" class="bg-light text-dark pb-24 sm:pb-32 px-4 sm:px-8 lg:px-12">
+        <div class="max-w-7xl mx-auto">
+            <div class="text-center mb-16 sm:mb-20">
+                <h2 class="text-2xl sm:text-3xl md:text-4xl font-semibold uppercase tracking-tight leading-tight">
+                    SHOWCASING CREATIVITY<br>THROUGH EVERY PROJECT
+                </h2>
+            </div>
+
+            <!-- Asymmetric Grid Row 1 -->
+            <div class="grid grid-cols-1 md:grid-cols-12 gap-6 mb-6">
+                <!-- Featured Large Project -->
+                <article class="md:col-span-6 group cursor-pointer">
+                    <div class="overflow-hidden bg-neutral-200 aspect-[4/3] mb-3 rounded-sm">
+                        <img 
+                            src="https://images.unsplash.com/photo-1558655146-d09347e92766?auto=format&fit=crop&w=1000&q=80" 
+                            alt="Audio Interface Device"
+                            onerror="this.src='https://placehold.co/800x600/333333/FFFFFF?text=COSMIC+AUDIO'"
+                            class="w-full h-full object-cover group-hover:scale-105 transition duration-700"
+                        >
+                    </div>
+                    <div class="flex justify-between items-center text-[11px] font-medium uppercase tracking-wider">
+                        <span>ANALOGUE SOUND</span>
+                        <span class="text-neutral-500">2024/</span>
+                    </div>
+                </article>
+
+                <!-- Smaller Project 1 -->
+                <article class="md:col-span-3 group cursor-pointer">
+                    <div class="overflow-hidden bg-neutral-200 aspect-[4/5] mb-3 rounded-sm">
+                        <img 
+                            src="https://images.unsplash.com/photo-1514432324607-a09d9b4aefdd?auto=format&fit=crop&w=700&q=80" 
+                            alt="The Next Vision"
+                            onerror="this.src='https://placehold.co/600x750/cccccc/111111?text=THE+NEXT+VISION'"
+                            class="w-full h-full object-cover group-hover:scale-105 transition duration-700"
+                        >
+                    </div>
+                    <div class="flex justify-between items-center text-[11px] font-medium uppercase tracking-wider">
+                        <span>THE NEXT VISION</span>
+                        <span class="text-neutral-500">2024/</span>
+                    </div>
+                </article>
+
+                <!-- Smaller Project 2 -->
+                <article class="md:col-span-3 group cursor-pointer">
+                    <div class="overflow-hidden bg-neutral-200 aspect-[4/5] mb-3 rounded-sm">
+                        <img 
+                            src="https://images.unsplash.com/photo-1556821840-3a63f95609a7?auto=format&fit=crop&w=700&q=80" 
+                            alt="Minimal Apparel"
+                            onerror="this.src='https://placehold.co/600x750/cccccc/111111?text=STUDIO+WEAR'"
+                            class="w-full h-full object-cover group-hover:scale-105 transition duration-700"
+                        >
+                    </div>
+                    <div class="flex justify-between items-center text-[11px] font-medium uppercase tracking-wider">
+                        <span>MONO APPAREL</span>
+                        <span class="text-neutral-500">2024/</span>
+                    </div>
+                </article>
+            </div>
+
+            <!-- Asymmetric Grid Row 2 -->
+            <div class="grid grid-cols-1 md:grid-cols-12 gap-6">
+                <!-- Left Small -->
+                <article class="md:col-span-3 group cursor-pointer">
+                    <div class="overflow-hidden bg-neutral-900 aspect-square mb-3 rounded-sm">
+                        <img 
+                            src="https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?auto=format&fit=crop&w=700&q=80" 
+                            alt="Cosmic Horizon"
+                            onerror="this.src='https://placehold.co/600x600/111111/FFFFFF?text=COSMIC+HORIZON'"
+                            class="w-full h-full object-cover group-hover:scale-105 transition duration-700"
+                        >
+                    </div>
+                    <div class="flex justify-between items-center text-[11px] font-medium uppercase tracking-wider">
+                        <span>COSMIC HORIZON</span>
+                        <span class="text-neutral-500">2023/</span>
+                    </div>
+                </article>
+
+                <!-- Middle Small -->
+                <article class="md:col-span-3 group cursor-pointer">
+                    <div class="overflow-hidden bg-neutral-200 aspect-[4/3] mb-3 rounded-sm">
+                        <img 
+                            src="https://images.unsplash.com/photo-1633167606207-d840b5070fc2?auto=format&fit=crop&w=700&q=80" 
+                            alt="Neural Pathways"
+                            onerror="this.src='https://placehold.co/700x500/222222/FFFFFF?text=NEURAL+PATHWAYS'"
+                            class="w-full h-full object-cover group-hover:scale-105 transition duration-700"
+                        >
+                    </div>
+                    <div class="flex justify-between items-center text-[11px] font-medium uppercase tracking-wider">
+                        <span>NEURAL PATHWAYS</span>
+                        <span class="text-neutral-500">2023/</span>
+                    </div>
+                </article>
+
+                <!-- Right Large -->
+                <article class="md:col-span-6 group cursor-pointer">
+                    <div class="overflow-hidden bg-neutral-200 aspect-[16/10] mb-3 rounded-sm">
+                        <img 
+                            src="https://images.unsplash.com/photo-1550684848-fac1c5b4e853?auto=format&fit=crop&w=1000&q=80" 
+                            alt="Pixel Dust"
+                            onerror="this.src='https://placehold.co/900x550/111111/FFFFFF?text=PIXEL+DUST'"
+                            class="w-full h-full object-cover group-hover:scale-105 transition duration-700"
+                        >
+                    </div>
+                    <div class="flex justify-between items-center text-[11px] font-medium uppercase tracking-wider">
+                        <span>PIXEL DUST</span>
+                        <span class="text-neutral-500">2024/</span>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== SERVICES & PROCESS (DARK) ==================== -->
+    <section id="services" class="relative bg-dark text-white pt-24 pb-16 overflow-hidden">
+        <div class="max-w-7xl mx-auto px-4 sm:px-8 lg:px-12">
+            <!-- Header -->
+            <div class="text-center mb-16 sm:mb-24">
+                <h2 class="text-xl sm:text-2xl md:text-3xl font-semibold uppercase tracking-tight leading-snug">
+                    HERE'S WHAT WE BRING TO<br>THE TABLE FOR BRANDS!
+                </h2>
+            </div>
+
+            <!-- Interactive Services Display -->
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center relative mb-24 sm:mb-32">
+                <!-- Left Index Counter -->
+                <div class="lg:col-span-3 text-center lg:text-left">
+                    <div class="text-2xl sm:text-3xl font-light tracking-wider">
+                        <span id="service-counter" class="font-semibold text-white">03</span><span class="text-neutral-600">/08</span>
+                    </div>
+                </div>
+
+                <!-- Center Image inside Dial -->
+                <div class="lg:col-span-5 flex items-center justify-center relative">
+                    <div class="absolute w-[300px] h-[300px] sm:w-[400px] sm:h-[400px] rounded-full dial-ring animate-spin-slow pointer-events-none opacity-40"></div>
+                    <div class="w-[240px] sm:w-[300px] aspect-[4/3] overflow-hidden bg-neutral-900 border border-neutral-800 relative z-10 shadow-2xl">
+                        <img 
+                            id="service-image"
+                            src="https://images.unsplash.com/photo-1586023492125-27b2c045efd7?auto=format&fit=crop&w=700&q=80" 
+                            alt="Service Preview"
+                            onerror="this.src='https://placehold.co/600x450/222222/FFFFFF?text=PRODUCT+DESIGN'"
+                            class="w-full h-full object-cover transition duration-500"
+                        >
+                    </div>
+                </div>
+
+                <!-- Right Service List -->
+                <div class="lg:col-span-4 flex flex-col space-y-3 text-center lg:text-right text-xs sm:text-sm tracking-widest uppercase">
+                    <button onclick="selectService(0, '01', 'https://images.unsplash.com/photo-1542744173-8e7e53415bb0?auto=format&fit=crop&w=700&q=80')" class="service-btn text-neutral-500 hover:text-white transition cursor-pointer">Brand New Strategy</button>
+                    <button onclick="selectService(1, '02', 'https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=700&q=80')" class="service-btn text-neutral-500 hover:text-white transition cursor-pointer">Statistics</button>
+                    <button onclick="selectService(2, '03', 'https://images.unsplash.com/photo-1586023492125-27b2c045efd7?auto=format&fit=crop&w=700&q=80')" class="service-btn text-white font-semibold underline underline-offset-8 transition cursor-pointer">Designing New Products</button>
+                    <button onclick="selectService(3, '04', 'https://images.unsplash.com/photo-1626785774573-4b799315345d?auto=format&fit=crop&w=700&q=80')" class="service-btn text-neutral-500 hover:text-white transition cursor-pointer">Logos</button>
+                    <button onclick="selectService(4, '05', 'https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=700&q=80')" class="service-btn text-neutral-500 hover:text-white transition cursor-pointer">Market Checking</button>
+                    <button onclick="selectService(5, '06', 'https://images.unsplash.com/photo-1513364776144-60967b0f800f?auto=format&fit=crop&w=700&q=80')" class="service-btn text-neutral-500 hover:text-white transition cursor-pointer">New Design</button>
+                    <button onclick="selectService(6, '07', 'https://images.unsplash.com/photo-1507238691740-187a5b1d37b8?auto=format&fit=crop&w=700&q=80')" class="service-btn text-neutral-500 hover:text-white transition cursor-pointer">New Design Systems</button>
+                    <button onclick="selectService(7, '08', 'https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=700&q=80')" class="service-btn text-neutral-500 hover:text-white transition cursor-pointer">Developer Website</button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Process Cards + Giant Marquee -->
+        <div class="relative py-16">
+            <!-- Marquee Text Background -->
+            <div class="overflow-hidden whitespace-nowrap select-none pointer-events-none my-8">
+                <div class="inline-block animate-marquee text-[16vw] sm:text-[13vw] font-medium tracking-tighter text-white/95 leading-none">
+                    <span>/MY PROCESS/MY PROCESS/MY PROCESS/MY PROCESS/</span>
+                </div>
+            </div>
+
+            <!-- Staggered Process Cards -->
+            <div class="max-w-7xl mx-auto px-4 sm:px-8 lg:px-12 relative z-10 -mt-20 sm:-mt-32 grid grid-cols-1 md:grid-cols-3 gap-6">
+                <!-- Card 1 -->
+                <div class="bg-[#181818]/95 backdrop-blur border border-neutral-800 p-6 sm:p-8 rounded-sm hover:border-neutral-600 transition">
+                    <h3 class="text-xs font-semibold uppercase tracking-widest mb-4">Design & Development</h3>
+                    <span class="text-neutral-500 font-serif text-lg block mb-2">//</span>
+                    <p class="text-xs text-neutral-400 leading-relaxed">
+                        We bring ideas to life through wireframing and design exploration, developing concepts and refining visuals to align with your brand identity.
+                    </p>
+                </div>
+
+                <!-- Card 2 -->
+                <div class="bg-[#181818]/95 backdrop-blur border border-neutral-800 p-6 sm:p-8 rounded-sm hover:border-neutral-600 transition md:translate-y-8">
+                    <h3 class="text-xs font-semibold uppercase tracking-widest mb-4">Prototyping & Testing</h3>
+                    <span class="text-neutral-500 font-serif text-lg block mb-2">///</span>
+                    <p class="text-xs text-neutral-400 leading-relaxed">
+                        We create interactive prototypes to visualize the design and ensure usability. Testing in real-world scenarios allows us to gather feedback and refine the experience.
+                    </p>
+                </div>
+
+                <!-- Card 3 -->
+                <div class="bg-[#181818]/95 backdrop-blur border border-neutral-800 p-6 sm:p-8 rounded-sm hover:border-neutral-600 transition md:translate-y-16">
+                    <h3 class="text-xs font-semibold uppercase tracking-widest mb-4">Execution & Launch</h3>
+                    <span class="text-neutral-500 font-serif text-lg block mb-2">////</span>
+                    <p class="text-xs text-neutral-400 leading-relaxed">
+                        With polished assets and production-ready code, we deploy seamlessly and monitor performance so your digital product hits the ground running.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== PRICING SECTION ==================== -->
+    <section id="pricing" class="bg-light text-dark py-24 sm:py-32 px-4 sm:px-8 lg:px-12">
+        <div class="max-w-7xl mx-auto">
+            <!-- Header Row -->
+            <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-12 sm:mb-16">
+                <h2 class="text-2xl sm:text-3xl md:text-4xl font-semibold uppercase tracking-tight leading-tight">
+                    PRICING THAT TOTALLY<br>FITS YOUR NEEDS!
+                </h2>
+                <p class="text-xs text-neutral-600 max-w-xs leading-relaxed">
+                    Check out our transparent plans where creativity and strategy come together to get great results every time.
+                </p>
+            </div>
+
+            <!-- Pricing Card -->
+            <div class="bg-neutral-200/70 rounded-sm p-6 sm:p-10 lg:p-12 grid grid-cols-1 lg:grid-cols-12 gap-8 items-start border border-neutral-300/60">
+                <div class="lg:col-span-5">
+                    <h3 class="text-sm sm:text-base font-semibold uppercase tracking-tight mb-3">
+                        LOOKING TO INCREASE TRAFFIC AND GENERATE MORE LEADS?
+                    </h3>
+                    <p class="text-xs text-neutral-600 leading-relaxed">
+                        Align marketing and SEO strategies to meet business goals. Best for founders and growing startups looking for consistent design & web velocity.
+                    </p>
+                </div>
+
+                <div class="lg:col-span-4">
+                    <div class="flex items-baseline space-x-2 mb-4">
+                        <span class="text-3xl sm:text-4xl font-bold tracking-tight">$2,499</span>
+                        <span class="text-[10px] uppercase tracking-widest text-neutral-500 font-semibold">/Monthly</span>
+                    </div>
+                    <ul class="space-y-2 text-xs text-neutral-700">
+                        <li>• 1 Homepage + up to 4 inner pages</li>
+                        <li>• Responsive & mobile-first design</li>
+                        <li>• Custom interactions & motion</li>
+                        <li>• Weekly progress & sync calls</li>
+                    </ul>
+                </div>
+
+                <div class="lg:col-span-3 flex lg:justify-end">
+                    <button onclick="openModal()" class="w-full sm:w-auto px-8 py-4 bg-dark text-white text-xs font-semibold uppercase tracking-widest rounded-full hover:bg-neutral-800 transition cursor-pointer">
+                        Get Started
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== FOOTER ==================== -->
+    <footer class="bg-dark text-white py-12 px-4 sm:px-8 lg:px-12 border-t border-neutral-900">
+        <div class="max-w-7xl mx-auto flex flex-col sm:flex-row items-center justify-between text-[11px] uppercase tracking-widest text-neutral-500 gap-4">
+            <p>© 2026 JIM/CARTER STUDIO</p>
+            <div class="flex space-x-6">
+                <a href="#" class="hover:text-white transition">Instagram</a>
+                <a href="#" class="hover:text-white transition">Dribbble</a>
+                <a href="#" class="hover:text-white transition">LinkedIn</a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ==================== CONTACT MODAL ==================== -->
+    <div id="contact-modal" class="fixed inset-0 z-50 hidden items-center justify-center bg-black/80 backdrop-blur-sm p-4">
+        <div class="bg-[#161616] border border-neutral-800 w-full max-w-md p-6 sm:p-8 rounded-sm relative text-white shadow-2xl">
+            <button onclick="closeModal()" class="absolute top-5 right-5 text-neutral-400 hover:text-white transition">
+                <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"></path>
+                </svg>
+            </button>
+            <h3 class="text-lg font-semibold uppercase tracking-tight mb-2">Let's Talk</h3>
+            <p class="text-xs text-neutral-400 mb-6">Tell me about your project and I'll get back to you within 24 hours.</p>
+            
+            <form id="contact-form" onsubmit="handleSubmit(event)" class="space-y-4">
+                <div>
+                    <label class="block text-[10px] uppercase tracking-widest text-neutral-400 mb-1">Name</label>
+                    <input type="text" required placeholder="John Doe" class="w-full bg-neutral-900 border border-neutral-700 px-3 py-2.5 text-sm rounded-sm focus:outline-none focus:border-white transition">
+                </div>
+                <div>
+                    <label class="block text-[10px] uppercase tracking-widest text-neutral-400 mb-1">Email</label>
+                    <input type="email" required placeholder="john@company.com" class="w-full bg-neutral-900 border border-neutral-700 px-3 py-2.5 text-sm rounded-sm focus:outline-none focus:border-white transition">
+                </div>
+                <div>
+                    <label class="block text-[10px] uppercase tracking-widest text-neutral-400 mb-1">Project Details</label>
+                    <textarea rows="3" required placeholder="Brief summary of your goals..." class="w-full bg-neutral-900 border border-neutral-700 px-3 py-2.5 text-sm rounded-sm focus:outline-none focus:border-white transition"></textarea>
+                </div>
+                <button type="submit" class="w-full py-3 bg-white text-black text-xs font-bold uppercase tracking-widest rounded-sm hover:bg-neutral-200 transition">
+                    Send Message
+                </button>
+            </form>
+            <div id="form-success" class="hidden mt-4 text-center text-xs text-emerald-400 font-medium">
+                Message sent successfully! We'll talk soon.
+            </div>
+        </div>
+    </div>
+
+    <!-- JavaScript Interactivity -->
+    <script>
+        // 1. Live Clock in Header
+        function updateClock() {
+            const now = new Date();
+            const timeString = now.toLocaleTimeString('en-US', {
+                hour: 'numeric',
+                minute: '2-digit',
+                second: '2-digit',
+                hour12: true
+            });
+            const clockEl = document.getElementById('live-clock');
+            if (clockEl) clockEl.textContent = timeString;
+        }
+        setInterval(updateClock, 1000);
+        updateClock();
+
+        // 2. Interactive Services Switcher
+        function selectService(index, numberStr, imageUrl) {
+            const counterEl = document.getElementById('service-counter');
+            const imgEl = document.getElementById('service-image');
+            const buttons = document.querySelectorAll('.service-btn');
+
+            if (counterEl) counterEl.textContent = numberStr;
+            if (imgEl) {
+                imgEl.style.opacity = '0';
+                setTimeout(() => {
+                    imgEl.src = imageUrl;
+                    imgEl.style.opacity = '1';
+                }, 150);
+            }
+
+            buttons.forEach((btn, i) => {
+                if (i === index) {
+                    btn.classList.remove('text-neutral-500');
+                    btn.classList.add('text-white', 'font-semibold', 'underline', 'underline-offset-8');
+                } else {
+                    btn.classList.add('text-neutral-500');
+                    btn.classList.remove('text-white', 'font-semibold', 'underline', 'underline-offset-8');
+                }
+            });
+        }
+
+        // 3. Contact Modal Handlers
+        const modal = document.getElementById('contact-modal');
+        const form = document.getElementById('contact-form');
+        const successMsg = document.getElementById('form-success');
+
+        function openModal() {
+            modal.classList.remove('hidden');
+            modal.classList.add('flex');
+        }
+
+        function closeModal() {
+            modal.classList.add('hidden');
+            modal.classList.remove('flex');
+            successMsg.classList.add('hidden');
+            form.reset();
+        }
+
+        function handleSubmit(e) {
+            e.preventDefault();
+            successMsg.classList.remove('hidden');
+            setTimeout(() => {
+                closeModal();
+            }, 1800);
+        }
+
+        // Close modal when clicking outside
+        modal.addEventListener('click', (e) => {
+            if (e.target === modal) closeModal();
+        });
+    </script>
+</body>
+</html>
